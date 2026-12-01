@@ -136,6 +136,9 @@ watch(holidayCheck, () => {
                         <SelectItem value="pl_PL">
                             <span lang="pl">Polski</span>
                         </SelectItem>
+                        <SelectItem value="ru_RU">
+                            <span lang="ru">Русский</span>
+                        </SelectItem>
                         <SelectItem value="pt_BR">
                             <span lang="pt-BR">Português (Brasil)</span>
                         </SelectItem>

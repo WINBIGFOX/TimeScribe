@@ -25,6 +25,7 @@ class LocaleService
         'fa_IR' => 'fa',
         'he_IL' => 'he',
         'pl_PL' => 'pl',
+        'ru_RU' => 'ru',
         'da_DK' => 'da',
         'de_DE' => 'de',
         'en_US' => 'en',
