@@ -12,6 +12,7 @@ import FrFlag from '@/Components/flags/FrFlag.vue'
 import IrFlag from '@/Components/flags/IrFlag.vue'
 import ItFlag from '@/Components/flags/ItFlag.vue'
 import PlFlag from '@/Components/flags/PlFlag.vue'
+import RuFlag from '@/Components/flags/RuFlag.vue'
 import UsFlag from '@/Components/flags/UsFlag.vue'
 import { Button } from '@/Components/ui/button'
 import { router } from '@inertiajs/vue3'
@@ -30,6 +31,7 @@ const locales = [
     { code: 'fr_CA', component: CaFlag },
     { code: 'it_IT', component: ItFlag },
     { code: 'pl_PL', component: PlFlag },
+    { code: 'ru_RU', component: RuFlag },
     { code: 'pt_BR', component: BrFlag },
     { code: 'zh_CN', component: CnFlag }
 ]

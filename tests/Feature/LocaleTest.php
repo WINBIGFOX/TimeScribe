@@ -56,6 +56,7 @@ it('uses the same effective locale for the document and application', function (
     ['fa', 'fa_IR', 'fa', 'rtl'],
     ['en_US', 'en_US', 'en', 'ltr'],
     ['pt_BR', 'pt_BR', 'pt_BR', 'ltr'],
+    ['ru_RU', 'ru_RU', 'ru', 'ltr'],
     ['zh_CN', 'zh_CN', 'zh_CN', 'ltr'],
     ['es_ES', 'es_ES', 'es', 'ltr'],
     ['nl_NL', 'en_US', 'en', 'ltr'],

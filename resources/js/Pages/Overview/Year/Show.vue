@@ -17,6 +17,7 @@ import es from 'apexcharts/dist/locales/es.json'
 import fr from 'apexcharts/dist/locales/fr.json'
 import it from 'apexcharts/dist/locales/it.json'
 import pl from 'apexcharts/dist/locales/pl.json'
+import ru from 'apexcharts/dist/locales/ru.json'
 import ptBr from 'apexcharts/dist/locales/pt-br.json'
 import zhCn from 'apexcharts/dist/locales/zh-cn.json'
 import { trans } from 'laravel-vue-i18n'
@@ -52,6 +53,7 @@ const localeMapping = {
     'fr-CA': 'fr',
     'it-IT': 'it',
     'pl-PL': 'pl',
+    'ru-RU': 'ru',
     'pt-BR': 'pt-br',
     'zh-CN': 'zh-cn'
 }
