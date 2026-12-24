@@ -30,6 +30,7 @@
         "umulmrum/holiday": "^0.11"
     },
     "require-dev": {
+        "baer-software/larabeacon": "^3.6",
         "cweagans/composer-patches": "^2.0",
         "driftingly/rector-laravel": "^2.7",
         "fakerphp/faker": "^1.24",
